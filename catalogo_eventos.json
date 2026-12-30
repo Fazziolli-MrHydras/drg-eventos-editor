@@ -1,0 +1,4682 @@
+{
+ "fonte_guids": "Francy02/deep-rock-galactic-save-lab/game_data.json (assets cozidos UE4.27); hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (extraido dos arquivos do jogo 1.40); hex do GUID = bytes crus no save para framework do Bosco e Freihand Tap Cap; 1250 GUIDs em comum entre as bases",
+ "eventos": [
+  {
+   "evento": "Aniversário",
+   "volta": false,
+   "itens": [
+    {
+     "nome": "Party Hat - Year One",
+     "tipo": "headwear",
+     "ano": "2019",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "EB84DD847132DB4787AB9D380E542339",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Party Hat - Year Two",
+     "tipo": "headwear",
+     "ano": "2020",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "2AC3F4701722B34983F6AC56AA9B833D",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Party Hat - Year Three",
+     "tipo": "headwear",
+     "ano": "2021",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "D581DDB7FB221C4C842FA0EE52A75B1F",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Party Hat - Year Four",
+     "tipo": "headwear",
+     "ano": "2022",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "1FDEF89B31F55F4C9F58BC539D67BC7F",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Paper Crown",
+     "tipo": "headwear",
+     "ano": "2022",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "2B87F19C8030FC4BB7859CADDA076B8D",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Party Hat - Year Five",
+     "tipo": "headwear",
+     "ano": "2023",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "19CC7F8569DE1A4081617E8EF9221541",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Party Hat - Year Six",
+     "tipo": "headwear",
+     "ano": "2024",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "22C8397F37D53D49A442B06BDFCBB60E",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Party Hat - Year Seven",
+     "tipo": "headwear",
+     "ano": "2025",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "30379E0A18A63B41B34EB7E9038BE853",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Party Hat - Year Eight",
+     "tipo": "headwear",
+     "ano": "2026",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "52FF596C0B8B1A458FA57D3509A7825D",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    }
+   ]
+  },
+  {
+   "evento": "Eventos Steam",
+   "volta": false,
+   "itens": [
+    {
+     "nome": "Award: Steamy Helmet",
+     "tipo": "headwear",
+     "ano": "2019",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "059EABDE0A2BA441A642A2F7D29D24E8",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Bolted Marauder",
+     "tipo": "headwear",
+     "ano": "2021",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "339AF8C0B7AE1B4AB8B76976B9E519A0",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Jagged Bugbasher",
+     "tipo": "headwear",
+     "ano": "2023",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "F71A55D0ECA92A4D87F2D51FF5557043",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    }
+   ]
+  },
+  {
+   "evento": "Operation ROGUE CORE",
+   "volta": false,
+   "itens": [
+    {
+     "nome": "Reclaimer Combat Pickaxe (set de picareta)",
+     "tipo": "pickaxe",
+     "ano": "2026",
+     "destino": "pickaxe",
+     "guids": [
+      {
+       "guid": "49AC08301AD5174B9F86C7D356400392",
+       "slot": "blade"
+      },
+      {
+       "guid": "A8FAEBB7C5A5EF4BAF46841AECF3461C",
+       "slot": "bladeSpecial"
+      },
+      {
+       "guid": "EC04C38AF154AF4CB0CA560FE0A78C8F",
+       "slot": "handle"
+      },
+      {
+       "guid": "BEE5D945A51C47469F595D7C845D57FE",
+       "slot": "head"
+      },
+      {
+       "guid": "ECE955AC217AC1448DFFDD6DA27D53D8",
+       "slot": "paint"
+      },
+      {
+       "guid": "3FAF908B450AF34EBD8159043458A516",
+       "slot": "pommel"
+      },
+      {
+       "guid": "55F6439E749BD84388E8F52A82EB143F",
+       "slot": "shaft"
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (assets cozidos UE4.27); hex do GUID = bytes crus no save e zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (extraido dos arquivos do jogo 1.40); hex do GUID = bytes crus no save (7/7 identicos nas duas); evento limitado 6/mai-9/jul/2026, anuncio oficial Steam"
+    }
+   ]
+  },
+  {
+   "evento": "Halloween",
+   "volta": true,
+   "itens": [
+    {
+     "nome": "Pumpkin King",
+     "tipo": "headwear",
+     "ano": "2018",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "465DB9B55AB90042A74F6543224EF239",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "The Witching Hour",
+     "tipo": "headwear",
+     "ano": "2019",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "B18A57F1C2FDE4488C63020614A2C5D3",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Horned Horror",
+     "tipo": "headwear",
+     "ano": "2020",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "B74D2AA0A0175C4492140E719F5C410D",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Deep One Galactic",
+     "tipo": "headwear",
+     "ano": "2021",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "E54C0AA9E443FF40ADDE04F4961C6EBE",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Headcracker",
+     "tipo": "headwear",
+     "ano": "2021",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "4418FFE8C7AA9D419C3FC201A19C8B30",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Hooded Monster",
+     "tipo": "headwear",
+     "ano": "2022",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "636A15D5BA4BA3468BC356FEB93EDEAB",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Scary Rubber Mask",
+     "tipo": "headwear",
+     "ano": "2022",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "F287964272EFEC47BB7D6373F459FEA8",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Mad Cap Clown",
+     "tipo": "headwear",
+     "ano": "2023",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "E3E780C202D4A0449B7F238D9521580D",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Creeper Wolf Mask",
+     "tipo": "headwear",
+     "ano": "2024",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "636EB129C0E26547A731FF5B6C0A5C1C",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Dawn of the Spawn",
+     "tipo": "headwear",
+     "ano": "2025",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "66E676D35A113F4493168CE2993B5B7A",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Straw Boss",
+     "tipo": "headwear",
+     "ano": "2026",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "DB7845E9C3C75A418C2689C490E40DA5",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    }
+   ]
+  },
+  {
+   "evento": "Yuletide (Natal)",
+   "volta": true,
+   "itens": [
+    {
+     "nome": "Yuletide Cap",
+     "tipo": "headwear",
+     "ano": "2018",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "F7778610C4EE57429D0FE3E072D0C44B",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Antler Cap",
+     "tipo": "headwear",
+     "ano": "2019",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "7D0F0AF81E5F5E4E909E6C21A3A5F6B2",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Yuletide Sock",
+     "tipo": "headwear",
+     "ano": "2020",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "7E5F17AD19714345952C0A1AE2B7AC2F",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Frosty Top Hat",
+     "tipo": "headwear",
+     "ano": "2020",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "E5A1E0B62DB8D44BBDDE07D6F201B537",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Stay Frosty",
+     "tipo": "headwear",
+     "ano": "2020",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "E3262E0F64C14A4EBB0825454CF0EE80",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Bauble Head",
+     "tipo": "headwear",
+     "ano": "2021",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "0EC0D1639B23E844A23CD64FCCD2F27E",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Treebeard",
+     "tipo": "headwear",
+     "ano": "2021",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "9574AF407FDA2A46AD2BAD22E430EBBC",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Reindeer Games",
+     "tipo": "headwear",
+     "ano": "2022",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "3A78344AD554C641945B49352DA28F6A",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Snowglobe",
+     "tipo": "headwear",
+     "ano": "2023",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "CD730C9E84B3A84F96BA135386533A35",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Gift Wrapped",
+     "tipo": "headwear",
+     "ano": "2024",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "CC775C4E9538E0418558E7CABBA037B7",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "The Tomten",
+     "tipo": "headwear",
+     "ano": "2025",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "6F8EC490A4B878499C4A752FE634B118",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Shooting Stars",
+     "tipo": "headwear",
+     "ano": "2026",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "6072ECF28CDEE345AAB8EB2A83DD73B4",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Yuletide Elf",
+     "tipo": "headwear",
+     "ano": "2022",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "D2D21743F21E0D4AA85F7224DFCB0FF5",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Yuletide Elf",
+     "tipo": "armor",
+     "ano": "2022",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "56F662EE637F374A94889E3A1DFEC0B9",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Garland",
+     "tipo": "tattoo",
+     "ano": "2026",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "7809B1E73672774C8F25B5C63C1F3E2C",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Chillaxe (set de picareta)",
+     "tipo": "pickaxe",
+     "ano": "2022",
+     "destino": "pickaxe",
+     "guids": [
+      {
+       "guid": "BB762A32671A6F4B8D088A0ED2E8B26E",
+       "slot": "blade"
+      },
+      {
+       "guid": "96493C33C54694468B8B590D33C93561",
+       "slot": "bladeSpecial"
+      },
+      {
+       "guid": "4515B8A89F17D249944B678007E844AA",
+       "slot": "handle"
+      },
+      {
+       "guid": "287C19E0F4A3474EAEC54E2B0788F643",
+       "slot": "head"
+      },
+      {
+       "guid": "DD3BEC439337424992D639378894B850",
+       "slot": "paint"
+      },
+      {
+       "guid": "32641478397EBA43826E9A60C1501A4E",
+       "slot": "pommel"
+      },
+      {
+       "guid": "E9D514EA1C2DCC4287A98B15A1471D94",
+       "slot": "shaft"
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Yuletide Special",
+     "tipo": "framework do Bosco (+ paintjob)",
+     "ano": "2022",
+     "destino": "item_skin",
+     "chave": "D3AF4B9E940FEF41A7DB46914463F084",
+     "destino_rotulo": "Bosco",
+     "guids": [
+      {
+       "guid": "FEE18C6E8CDEC440BABF0731A4660EF3",
+       "slot": "framework"
+      },
+      {
+       "guid": "ADD6729789A91F48A2101516F0316EF9",
+       "slot": "paintjob"
+      }
+     ],
+     "fonte": "zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (extraido dos arquivos do jogo 1.40); hex do GUID = bytes crus no save; asset 'Yuletide Bosco' Owner=Bosco (ItemSkin); destino UnlockedItemSkins[chave do Bosco].Skins"
+    }
+   ]
+  },
+  {
+   "evento": "Festival Lunar",
+   "volta": true,
+   "itens": [
+    {
+     "nome": "Lunar Festival Widebrim",
+     "tipo": "headwear",
+     "ano": "2022",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "91CB21E4D4F2B34CBD84FE1A021EF759",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Lunar Rabbit",
+     "tipo": "headwear",
+     "ano": "2023",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "70EFFD1281D4E44A9ECC0EF754AB16F7",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Enter The Dragon",
+     "tipo": "headwear",
+     "ano": "2024",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "E41266F97F194346A163CAF108D2FA9C",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "The Serpentine Special",
+     "tipo": "headwear",
+     "ano": "2025",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "42129ECD0B62E143A351DFE92B60BD74",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Staggering Stallion",
+     "tipo": "headwear",
+     "ano": "2026",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "0242BFE4A8C63C42BB3EF8DE7370741D",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Peerless Warrior",
+     "tipo": "headwear",
+     "ano": "2026",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "0DC456998809CB4A90AA4E32FB456434",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    }
+   ]
+  },
+  {
+   "evento": "The Great Egg Hunt",
+   "volta": true,
+   "itens": [
+    {
+     "nome": "Bunny Bun Bun",
+     "tipo": "headwear",
+     "ano": "2022",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "FF27C4A01031D44DB650DC55127762E5",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Sunny Side Up",
+     "tipo": "headwear",
+     "ano": "2022",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "5B94CCD5A3096745B75CD927295C41EF",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Chicken Cap",
+     "tipo": "headwear",
+     "ano": "2023",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "D7DA74102FA24645B956552974F09268",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Eggshell on Your Egg",
+     "tipo": "headwear",
+     "ano": "2023",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "1E18BE75711C394DA1F971C100EFF961",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Basket Case",
+     "tipo": "headwear",
+     "ano": "2024",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "0431E74865E983418F3C718D0198916C",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Winged Buckaroo",
+     "tipo": "headwear",
+     "ano": "2025",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "61EB952F661132438B08F3AE1E4D2984",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Egg Procurement Specialist",
+     "tipo": "headwear",
+     "ano": "2026",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "53CBDDD9BD100849B910F967C6E722EC",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    }
+   ]
+  },
+  {
+   "evento": "Space Beach Party",
+   "volta": true,
+   "itens": [
+    {
+     "nome": "Coconut",
+     "tipo": "headwear",
+     "ano": "2022",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "50608A6B3F59C14FB9BFE787B5D59C06",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Flamingo",
+     "tipo": "headwear",
+     "ano": "2022",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "EB884CCB106BA5468C45D8CC6E5ECF89",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Great White Delight",
+     "tipo": "headwear",
+     "ano": "2023",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "8BB1D035881C624792E8B354A012D08A",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Tentacle Topper",
+     "tipo": "headwear",
+     "ano": "2024",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "CBD14ACE8E2BF14CA05A231BD58FAF87",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "The Swim Instructor",
+     "tipo": "headwear",
+     "ano": "2025",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "B596374D0EC44C4995135A3D4DC8DC81",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Tactical Turtle (Shelly the Shellmet)",
+     "tipo": "headwear",
+     "ano": "2026",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "85BB06DF2536AC43B98D627DF5D479CD",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    }
+   ]
+  },
+  {
+   "evento": "Oktoberfest / Rocktoberfest",
+   "volta": true,
+   "itens": [
+    {
+     "nome": "Oktoberfest Fedora",
+     "tipo": "headwear",
+     "ano": "2018",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "587E3CB7F1EBE443ACB223C09D01DA94",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Kegger",
+     "tipo": "headwear",
+     "ano": "2022",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "ACA2301B30EC7A4E9BFA5F611FDCA08A",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Trachtenhut",
+     "tipo": "headwear",
+     "ano": "2022",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "4B54D07FA4A0534BBC3A96F3D999D328",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Sausage Bucket",
+     "tipo": "headwear",
+     "ano": "2023",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "0F615D9CF7532B4F82A2938AB92B1352",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Brass Wurstblower",
+     "tipo": "headwear",
+     "ano": "2024",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "2A40657FDA31A248AF971EA2DD5D4C8D",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Salted Snackmeister",
+     "tipo": "headwear",
+     "ano": "2025",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "6A4F0875E43DCF45935787B529BCDC5B",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Lederhosen",
+     "tipo": "armor",
+     "ano": "2024",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "2B2CC963A9DFF147B94250BBE5F6F944",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "53C2588171983E448F91DA2DDB21496F",
+       "anoes": [
+        "Scout"
+       ]
+      },
+      {
+       "guid": "61B924A54BA9904EB8D442C0B7CF40E8",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "DF0C65E10758F447BEA873619BA70A89",
+       "anoes": [
+        "Engineer"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (extraido de assets cozidos UE4.27 do jogo); GUID validado contra o save do Paulo: hex do GUID = bytes crus no save (523/538 vanity e 47/48 picaretas resolveram)"
+    },
+    {
+     "nome": "Freihand Tap Cap",
+     "tipo": "headwear",
+     "ano": "2026",
+     "destino": "vanity",
+     "guids": [
+      {
+       "guid": "1E9140E45B9D8340AACD5577B79D5E24",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (extraido dos arquivos do jogo 1.40); hex do GUID = bytes crus no save; AccessoryHeadVanityItem (unico da classe na base)"
+    }
+   ]
+  },
+  {
+   "evento": "Pinturas de Armadura",
+   "volta": true,
+   "selo": "todas as pinturas de armadura",
+   "itens": [
+    {
+     "nome": "Amber",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "38B4BE8A46984A4EAC8463EA8F5B7E42",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "3F9AC0C97DA5CB4183652F5DA4C806F7",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "EA75557C6124BD419CFB18F1D586B8A5",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "B4FA35DCCF87D64DBF07FC3D45D8E708",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Aqua Force",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "DB0DDEAF4409274A8D41FB1054226986",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Azure Draft",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "D10335DC017E15489538A293410DD051",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Biohazard",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "DLC paga",
+     "guids": [
+      {
+       "guid": "D5A5436018AD7C458E0710B8BCE03D29",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "65E9E8D42CD8B545BCFBA2A92BCDAB9A",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "54BA2FA0A3EA764DB759ED5787BDA81E",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "EE14BE9AD26EE546A91197C640EC92F7",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Black Crag",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "BA2540C7DD0B144182F3287B87E17E60",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "E4F7B7E49D536247972E8CCA1D98460F",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "59DAD427A0C49E4897475DB50E62478A",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "05CC3A8E8AA7D7418E5A3D8DCE9D2739",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Bone Yards",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "F426D3ACC50D9D42B1B1EFFA528CEB66",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "EE77AFB608B8D748974FFD277814CF8D",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "BD4E33D87A19E542A47876F9D1B245C9",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "3C2271465FC6D54E8D7659F0F0B9D086",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Boot Camp",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "76A055C246FD1A449BFB9BA01B6DECE6",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "0FEE03065A88E04FABBD480E88866FC2",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "E4867400CCF42F43B46162D454CB7CBF",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "58B96806B23BEA4FB451A00089A7AB04",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Bough Buster",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "B56C2C9CD7472240BCEB54E7FC2FDBE9",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "F6E7487327BE4943B5E4EC4F1119F736",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "E6B7D6EC8647134E9406BCA95BCB6370",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "22DA9849AEDBAF4C834FDEC7C869410F",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Brassy Swirls",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "49357809A599304EA8D3ED2D1E0B9C44",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "1D5B8BE0B7312B41A6B88E3D0DE5E8C1",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "0072CC9278FCFD4DBAB99EF9C8D410B8",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "99746DCA4B9935448D35FFCB81983263",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Brushed Metal",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "8B7D95AB345B3146920F364ED4CAB0B8",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "1C216CDA49790648AAA24428F94F5E1E",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "32C8CB4C9A25B94EB48A5B4130FC6E44",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "B92EC9F6BAB6DC4A924874240546D11A",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Chalkbuster",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "87C03FBC6A0015428436DE9826153138",
+       "anoes": [
+        "Driller"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Chipped Shadow",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "6D4484D9C7735E458534D22736F1A102",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "6DA8284FC3DD8F4D8BBE44FBB7A542C1",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "ACE0879FFF188340966A399E51036A7B",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "114F31626C3C8E4BB942C3CE5224BD48",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Chocolate Reign",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "0067BE4964B9994BBFCAC5E5C17B03B9",
+       "anoes": [
+        "Driller"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Cobalt Umbra",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "FEA82896D8F2DF418FD7B1178B220EE6",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "2591394E95F1134FBD99539DB0D3C015",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "A4340397855C9A498D95C296BC4218B3",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "BA5728B37EE8A74F8BD84892DCE11F9D",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Colossus",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "7B7CFF339A6ED34FBAF957A441F1B0E2",
+       "anoes": [
+        "Driller"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Combat Cleaner",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "1BE43AB53CFEF6468BB668210A160AB7",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "ADE55B70454574448272BA4399FB3444",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "30EFE9309D393A4FB3EF03A533CA241D",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "D535BD5DD476DD48A171B1BCB165CBFB",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Copperbug",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "636D6F16A842EF4BB133752E2380335A",
+       "anoes": [
+        "Gunner"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Crispy Contrast",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "92A417227F2BE446830790BFEDFBE474",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "3B18969D4B9F54429B9CED1E03C45644",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "7F5AD026AD4C964CB899E2D2B9E54C4A",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "01B04B5B702FAA4D8E60B01AE78589CB",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Crude",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "DD4A8659BF809E44A9FCBC2FBCEFAF9A",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "B3ED4208D4266343B91FFD551E3A3400",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "5EF62C2361FD8C4291EF77863206260B",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "CB5A9DB18CD4AC40A751A63926ED4F1C",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Dark Future",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "DLC paga",
+     "guids": [
+      {
+       "guid": "1A47496926910F40A5CC925A5CEA33FC",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "D85EA899412A2B41B2A082D4A14F6F6F",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "8CA9767669A8D548AEE849085F019685",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "96F79295BE5F1848B399EDC64571879B",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Dark Neon",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "20AEB23D23D6DC4091559AD5FD39B65B",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "6416B08F69346446A2E2D5E26D72D50D",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "CD8312BB3DA39946B08106FC4B0E0851",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "A02B17E7121A7845AE3D743C38F3CD3B",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Dark Stripes",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "C06B545F56FF8842873DFD5C89E2F5AD",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Dawn of the Dread",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "DLC paga",
+     "guids": [
+      {
+       "guid": "38E6A802FC80F5499A37672728637FE6",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "45A96A99DCD2AE499DEF38B2828DB9F9",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "156EDF926D70234989F1B13B3CB95DF4",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "314AEB8A9434C449B76D79E3F390CB70",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Decontaminator",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "DLC paga",
+     "guids": [
+      {
+       "guid": "3ECF0B72582DE543B73E8A1197883F33",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "538FB53517B5BC42B2DD7B400117A101",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "B7A7275ECDDC3F4A91487C27CBE01419",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "0E8B4204E1CBA94AB292417B61B125B9",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Desert Road",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "FDA5B5BA82D505458DEDFC8955624C29",
+       "anoes": [
+        "Gunner"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Distant Fields",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "A5C6CB1D3E00144D9D3C8D169C022E4B",
+       "anoes": [
+        "Gunner"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Dune Raider",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "24DB34C07DC76442882425750111DE05",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "04D9687D52AC8A4C880CB588FB0122D4",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "819EC390A593624CA9A2414567416B26",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "C576747A1F62D841B8B09479A6FD000D",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Dust Runner",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "A83BA78A1B3A544A8DC7DF05B3FC8107",
+       "anoes": [
+        "Engineer"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Dusty Winds",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "496E73679E73444CB665C03EB9A5D1D3",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Ember Fury",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "AEC426D6D7C9C94397F6CCD24158C205",
+       "anoes": [
+        "Engineer"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Explorer",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "34945F9F7244AB448794ABD2E2CA440D",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "1F021FC886B319478FD92D6CC7919A64",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "09F5BF88FE3BA64F9E5F5CE7D8058DA4",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "BCBBD9D043725D418C79FC7828D37E4B",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Frigid Tiger",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "8B15FB3727AA7745AFEC119D0F9A4B47",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Gritty Sandbox",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "1E6694482ACDF6429F4414FBB57DB425",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "C14F47E385A9024F858AED9E799C1A64",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "1827EC14F67CC94B8A4A4139E9E66632",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "A93353C34966F74EBBE8661DD0CBACAC",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Grunge Buster",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "9407F1F4A350F64D8F3983957453348F",
+       "anoes": [
+        "Engineer"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "GSG Guardian",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "DLC paga",
+     "guids": [
+      {
+       "guid": "9FFEC356E43D714E9CC2D127B5188075",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "497A36A2598A31478170BF514ADC3689",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "B9D444239DF6B644B5274184295FF456",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "8C29769E02378048B2621C1430B6772A",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Harbinger",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "B75A64CB9F5A2B45A2B25F85F7CD1357",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "4B1179E88759C349A6A473562809E6F3",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "1D5A856D32A4A14F98A8731CBDC191E5",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "5D4A5E99EDE9DC4E9CB1A14042CFDB40",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Hospital Gown",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "interna (medbay; não é desbloqueio normal)",
+     "guids": [
+      {
+       "guid": "BF3958446D42AF4D97AD3018F794443D",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Hospital Gown Barrel Pattern",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "interna (medbay; não é desbloqueio normal)",
+     "guids": [
+      {
+       "guid": "DADA38D107D98645A7C0EBE8BC2BDE31",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Hospital Gown Beard Pattern",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "interna (medbay; não é desbloqueio normal)",
+     "guids": [
+      {
+       "guid": "347FE8C104CF324381F7304AE2A25CB3",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Hospital Gown Beer Pattern",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "interna (medbay; não é desbloqueio normal)",
+     "guids": [
+      {
+       "guid": "B372AE1138782540A0C9A7F888E62448",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Hospital Gown Bosco Pattern",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "interna (medbay; não é desbloqueio normal)",
+     "guids": [
+      {
+       "guid": "4103D641B5996D4B88673C08D5B36031",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Hospital Gown Camouflage Pattern",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "interna (medbay; não é desbloqueio normal)",
+     "guids": [
+      {
+       "guid": "09798F556E4AAE469068AEDA04D77D01",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Hospital Gown Dwarf Pattern",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "interna (medbay; não é desbloqueio normal)",
+     "guids": [
+      {
+       "guid": "3DF2575D8C75814488A1D453A1159D57",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Hospital Gown Dwarven Pattern",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "interna (medbay; não é desbloqueio normal)",
+     "guids": [
+      {
+       "guid": "7D0736C441FB3247BF3B8CE226FE2303",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Hospital Gown Floral Pattern",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "interna (medbay; não é desbloqueio normal)",
+     "guids": [
+      {
+       "guid": "F9FF4153D6FD5B4989F3DBC03838DC3B",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Hospital Gown Glyphid Pattern",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "interna (medbay; não é desbloqueio normal)",
+     "guids": [
+      {
+       "guid": "EFA9C0BE7A4BA34295AF126C3D356ACD",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Hospital Gown Heart Pattern",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "interna (medbay; não é desbloqueio normal)",
+     "guids": [
+      {
+       "guid": "160C90BE75D8B64FAA4B9F1909082EAC",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Hospital Gown Hot Pink",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "interna (medbay; não é desbloqueio normal)",
+     "guids": [
+      {
+       "guid": "F31E74A7EFDEF4448656C8DED584E29F",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Hospital Gown Leopard Pattern",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "interna (medbay; não é desbloqueio normal)",
+     "guids": [
+      {
+       "guid": "1062BCCAF8D995458414B2F638F93706",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Hospital Gown Molly Pattern",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "interna (medbay; não é desbloqueio normal)",
+     "guids": [
+      {
+       "guid": "859F5EEACB36E243AE028DE7F043AA19",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Hospital Gown Pickaxe Pattern",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "interna (medbay; não é desbloqueio normal)",
+     "guids": [
+      {
+       "guid": "3FBFA2DFD32DF34197C832D9E1C43CC1",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Hospital Gown Rocket Pattern",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "interna (medbay; não é desbloqueio normal)",
+     "guids": [
+      {
+       "guid": "C187CB11C2FB924AB343EA9D68DCF637",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Hospital Gown RockPox Pattern",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "interna (medbay; não é desbloqueio normal)",
+     "guids": [
+      {
+       "guid": "6D4A06108F83B448B364164E7E327833",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Hospital Gown Star Pattern",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "interna (medbay; não é desbloqueio normal)",
+     "guids": [
+      {
+       "guid": "2B717AF059E732429CBB32AA07E70845",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Hospital Gown Striped",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "interna (medbay; não é desbloqueio normal)",
+     "guids": [
+      {
+       "guid": "63254FE2ED2FFA45880DD097123A4A4F",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Hospital Gown Tartan",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "interna (medbay; não é desbloqueio normal)",
+     "guids": [
+      {
+       "guid": "018B16B48BE0D14092A43D82A14D6F55",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Hospital Gown Zebra Pattern",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "interna (medbay; não é desbloqueio normal)",
+     "guids": [
+      {
+       "guid": "1B56706CA680854A9CE60BDA265E93D9",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Ikari",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "FED8A1BE4E98844D92236CBB17F86D63",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "C3BB35263A3B8D4380F3CE8BDA8CE79C",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "D7D17D50E4F5BA4D9D430639164A0127",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "80B3ACBCC1D8C4408AB8678BE5F9A782",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Intricate Carver",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "9AFAF0D7BA0AC04794468ABA5A40DA19",
+       "anoes": [
+        "Driller"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Lederhosen",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "evento Oktoberfest/Rocktoberfest",
+     "guids": [
+      {
+       "guid": "539D279371EDB04CAF3DA84E9CC19D29",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "9C65F221A0301646942B31B04068F757",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "61D9724788456F48A74F9731350B6A84",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "FB59C5250927FA44A1511451A1925BB5",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Lilac Loadout",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "DB83CD49BD57D645BFE460FBE01B9001",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "56A701F77A4B7945965A29F9CDB904BF",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "E5F44326FC1AC24F947A1F87F62761FA",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "5A044AF9C72CAD40AE595EA66006DE5C",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Lime Thunder",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "43E91AA86E539E4C8DA45FC4D3986A7A",
+       "anoes": [
+        "Gunner"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Malachite",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "23580CD10553ED40AE15FAB90DBE6D92",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "D5B67C034E6E184E8B4D4DF299E1A112",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "78763A0204F1FB4598FB60F13D0197FE",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "E97AC35CB4DE7B46B2BAD6FB9880C035",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "MegaCorp",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "DLC paga",
+     "guids": [
+      {
+       "guid": "85411657F5B07245994FD9507661BC6D",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "D268D3C4E7096748A0F48D6EB7092B10",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "7F48A45594A7D04C90C49B69B5575200",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "0077CC9BF3C28042860190439333CD60",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Mercury Bulwark",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "CCF825C68F5D394B879635CB6EA9E5AA",
+       "anoes": [
+        "Gunner"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "MK1 - Company Standard",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "padrão da armadura MK1",
+     "guids": [
+      {
+       "guid": "DCDFA7DC7FDB3F49A3DBC18798F8097E",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "55DC1C6CA575DE47943116C907E2586A",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "FA17BDD074C34E43843380922FC5E1AE",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "61DD39A066E28B4EAB15F926895DFBDF",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "MK2 - Company Standard",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "padrão da armadura MK2",
+     "guids": [
+      {
+       "guid": "6996251D0DA20548B2594D274CBA1298",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "C04A82FD3BD9D0498EF97B85A555E822",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "41409D60DAFF6A46B1930AB76CC87C6D",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "CB670014575A764193EB611A7A7630A0",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "MK3 - Company Standard",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "padrão da armadura MK3",
+     "guids": [
+      {
+       "guid": "CEE5DC5173FEAC43881FBA26777563F7",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "A9E91C92DD9DA244AC5C0A4464C640C9",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "374C0DBE720ADB41903CE504644807D7",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "DAD6D03F1FAF1E4090C855211FA82DB9",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "MK4 - Company Standard",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "padrão da armadura MK4",
+     "guids": [
+      {
+       "guid": "1D484B52ECC6854AA5EA54596A9B0443",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "44BD0000DD41D940B6AF6317A53F7356",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "BC7716C30CF40F4CB888513B98C0C7CE",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "953A4CB75398B242A1D0C02ED0814294",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "MK5 - Company Standard",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "padrão da armadura MK5",
+     "guids": [
+      {
+       "guid": "3C007E4AAC91D240BA542E126481DFA5",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "C8B18A73E9538748916CE56B6A7143E1",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "9022EAF14D28404F8DDB52CB7905871E",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "CCD37027CC926246AB2F789A3793F33F",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "9E542DA0DD02B1418505686D6AF6CABD",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "F4AD6EAB457E5D419C5EBBFB38BD982A",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "CAE2CAD1627569469F40A86E1864B6E8",
+       "anoes": [
+        "Scout"
+       ]
+      },
+      {
+       "guid": "D4EF48495E12614483B21E374E65FEAD",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Monochromatic",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "D60954FDC866C9439346C07333D35046",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "80C5FEE77494DA418B09A402E19D3AAB",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "56CE32F232D4AB4A9DB4B72906FF7A4D",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "39CBB611A0A6CD47B3753AD0228FEC64",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Moss Crawler",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "06E632BD0EA81B4F816FCD6FDC6FBC00",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "AF35AD61182F47459F6711ED3BA5B92B",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "EB0C73AE6BFC27429401A8FB1F57D351",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "AC7859D4EADE724B86F9F3F5822D589C",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Mud Runner",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "DEAE9D528AC86143885CBB46AD0609DB",
+       "anoes": [
+        "Driller"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Muddy Path",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "69784395ADA2984B9BCDE55D5E841D35",
+       "anoes": [
+        "Driller"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Orange Geek",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "84153686DBDAEE449C8F4377AC8DFCD9",
+       "anoes": [
+        "Engineer"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Order Of The Deep",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "DLC paga",
+     "guids": [
+      {
+       "guid": "6AC3EEEED4037741AD4F6BBE4749242B",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "B7C88E3231FD7C459A5335A5EA6AD646",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "27632C4C5C146246BDBD8F838D12C57F",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "A305284CB159C040A56F21D8DD15179A",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Oxidized Copper",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "2A14F0B7679C8E4092A22D5AE81958F1",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "A322EAA8764605429D9ECE4861BA74BE",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "1941FE0DA7CCB94389B96424F31B488F",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "0010DF5D741CD34F99173679895C9F53",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Plastic Coating",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "6E67189824E7034DB05C6967179D05D1",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "2EE477E53B52794EBCC301667368656B",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "23AEABFF44C7B349A945AF9DA28FBE97",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "7E31F950A5256C41AC40B196B8CD11C3",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Platinum",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "991F0335FEAC364F89E229EBFDB134B5",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "5F1A219C7E21D440942F23B2A0B9007D",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "47166F69713F2345A80516CA89DBD488",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "02F3C2B10143E9449C3A70DA42FA0543",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Pretty in Purple",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "007C119E8740B24C81E7447E209DB0B8",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "56CFC3512E719A44B46100E36584867A",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "79329C3B416A6C40B71804DF50622D42",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "28A3A057F57B0E44A0EB32EAE8191E1D",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Regal Aegis",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "99CD0CDB80834B4AA993F1E2C4671D4B",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "48A67999D3AF0D4FA1574D922DC02471",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "B4F84DDB5051EC45B995EB20D21FB1BD",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "03092C4C23581642BC4B915CDD9AA56B",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Relic Raider",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "DLC paga",
+     "guids": [
+      {
+       "guid": "196589C1607336499B9F5246593D79BA",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "AB373BD0F733B74D9982CBEF55C25407",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "B403CADA21991645A49DEB6477A7ADFB",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "EDDD38E224CFB148AC1F5C7692CE9C0C",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Retro Galaxy",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "80AD0A744960A2408EFAA5CBE7AD1798",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "884F03094579EE49996C950E40BF6703",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "499A5150DE202345A1F42457774307D2",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "DDFA7A997BF5FA46BD180CC86F6E023C",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Rival Tech",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "DLC paga",
+     "guids": [
+      {
+       "guid": "484DC2AA9B4B8246ADF162FCA443744C",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "1B25DFB9AC7044419BC4DF12AD3DC2DE",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "DD460C23E75A9349AEA4246B0D886754",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "3A9AD809030C5F439FFB38A475462851",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Robot Rebellion",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "DLC paga",
+     "guids": [
+      {
+       "guid": "00808BF05502624A9D6F0C591979AF63",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "993764CB015EFE409A036407603ED783",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "74A8E48B1D37B343A4F761BD39BAC9FF",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "1ED2C5529A4C954C9699F056DC4CE3B3",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Roughneck",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "DLC paga",
+     "guids": [
+      {
+       "guid": "2B1754AB4CCD834494AD86FADA6FCB6B",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "AE8AA7B31A9B3942B9F6FD87B49F0AF0",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "C2805F192C87D14B9BCA5168B87DA2D8",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "C2EC681F84664A4D81E86BEB8460054A",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "53D8D753B3EC2A42B33CD5A9756456CF",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "E7AA784D99EDF445BEA115B2E00280DA",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "A07CE1DA8E0AF048A28EE15611356331",
+       "anoes": [
+        "Scout"
+       ]
+      },
+      {
+       "guid": "C82307806CF9664990C6E09AA56809FB",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Rusty Colossus",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "BEE7FE68C4B8774DA0F02397E1C93FED",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "D4FF134E9A992E4383E5108419FAA24C",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "34209A6C6611824E82739737BE583B2D",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "ABFDA3495970A44C839BDC25C6116BA2",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Scale Brigade",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "assignment Armor Hunt (rank)",
+     "guids": [
+      {
+       "guid": "71901424329FB349A131DA3FE28D4E0E",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "E3EF1EB3CCCFA740811FBC0D34D255DE",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "03CD615742F2704B896EE8C0A3ADA7E1",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "B9D24EEB4FD0A14A93831A3E5C20B61B",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Silver Crackle",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "6145C8DA02A31C49A3C302BE6594726A",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "34E8B29B1C88694FA4A4164C5A8CB7FF",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "2478D76B9A66AB42BFA01BE90E06463E",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "069E9135F4015E489963BF1CB6E9B92C",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Skullcrusher",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "DLC paga",
+     "guids": [
+      {
+       "guid": "27E336058363D2459B9E00CE18F3C691",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "CCF1609A3A32B148B6857CC5B26408EF",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "A0FF20CDC183A04EB551152319D2AC4D",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "A632C6B9F0468342BDEAE485ADB1647C",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Speckled Predator",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "4DA2F824D40C4745B9513D2C0F5408E3",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "A0295288A7DA2543A3248338BE467B47",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "DD20854F867A3A498877CC70DA47AEAC",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "9ADDF74402712E4886CA083DE74A68DA",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Splattered",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "57FAB47289D73842A06CD8B1A23B7F20",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "D98820D55F70A04FA042A415B075F06B",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "CC9ED1C95FBBC849801E72AD273429D1",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "34415C4EE679BF418365F807398A8405",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "StreamSuit 5000",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "DLC paga",
+     "guids": [
+      {
+       "guid": "57B061048DC57448AC78BD7E1166A9D9",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "8F5B82BC751ED64E9A561B802060DEB9",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "1D8D15217860B84F9EB8DF42CC28D499",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "69A323D44117A44CA326B6779358CC97",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Subtle Shadow",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "C6A248B74E7FB64792BD5E393745C6FC",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Teacher's Pet",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "8D63DDC8925C314DA793D3614FCECAF1",
+       "anoes": [
+        "Engineer"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "The Supporter",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "DLC paga",
+     "guids": [
+      {
+       "guid": "43880990B735F94CBBFEBBA53635C117",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "8529D698D63D7340AB96782B95BECA9B",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "CA3B183E4A858F4D95A63CDCFC7DFA0E",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "8CA8E4CFD6D94848A716CF36031E3D4A",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Top Dog",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "0B7F5F735F584745BBBCF5E215A050FA",
+       "anoes": [
+        "Engineer"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Topsoil Defender",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "32F6E884D938A242886AB3C2AD4D7DC3",
+       "anoes": [
+        "Gunner"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Toxic Defender",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "725D907BAD703B42BDB1ECF8F6088AB9",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "644AA2811B108D46B5994279A29CF877",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "C1561BB846F72A4E82ACF9349820546E",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "29579C2243B95A41B3C88195EA556D42",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Umber Corrosion",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "A6CBF667B184EB41B0E70A68E74974C1",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "F75E0920F6110F47A4A5870796DD6F72",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "B24E61B38047184185E9151C95C902B9",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "305AB8CF5122BD46A57D3E68BEBB476B",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Verdigris",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "origem não confirmada",
+     "guids": [
+      {
+       "guid": "4DDAA57F8F95204CAB9EA459B788B9D4",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "62205D9CE9733B468E5CD48ADA95B419",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "6B19D4CAB6F5294480DEE30835D9E1AF",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "AD73D5D2BAD5644EB7B5E5CC9DDFAA0B",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "Francy02/deep-rock-galactic-save-lab/game_data.json (vanity type=paint, assets cozidos UE4.27) + zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    },
+    {
+     "nome": "Yuletide Elf",
+     "tipo": "pintura de armadura",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "evento Yuletide (Natal) — material padrão da roupa de elfo; no jogo normal não aparece na lista de pinturas (só com o mod Cosmetic Restriction Remover)",
+     "guids": [
+      {
+       "guid": "16BDEEF31AA95046AB7D7B9D2B78F858",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorMaterialVanityItem, arquivos do jogo 1.40); hex do GUID = bytes crus no save (destino UnLockedVanityItemIDs)"
+    }
+   ]
+  },
+  {
+   "evento": "Armaduras",
+   "volta": true,
+   "selo": "todas as armaduras (frameworks) das 4 classes",
+   "itens": [
+    {
+     "nome": "MK1 Armor",
+     "tipo": "armadura (framework)",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "padrão inicial (já vem liberada no jogo)",
+     "guids": [
+      {
+       "guid": "CB8F03554A8FBE4AA6CC0D00F0C9C26A",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "691C6A9D33B03D4BBB89C501E9857017",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "EC88C4D809DD0E4D85EDF8C632CAB51C",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "A8EAC92C72A84048AF4048EB1F63494D",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorVanityItem, arquivos do jogo); classe no nome do item"
+    },
+    {
+     "nome": "MK2 Armor",
+     "tipo": "armadura (framework)",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "loja do jogo (Accessory Shop), rank 3",
+     "guids": [
+      {
+       "guid": "DF35DAFC2CBDD84580C84B35248BC5AF",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "54BCA9013BA30C408F5F73020857D1FF",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "1E419F741DA2754993B99649E2D6C868",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "46A93FC8BA8F634597C9F83912566AD3",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorVanityItem, arquivos do jogo) + Francy02/deep-rock-galactic-save-lab game_data.json (vanity armor, classe explicita); GUID identico nas duas bases"
+    },
+    {
+     "nome": "MK3 Armor",
+     "tipo": "armadura (framework)",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "loja do jogo (Accessory Shop), rank 7",
+     "guids": [
+      {
+       "guid": "7C34048CE0E76346910AF701C9FCE639",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "2E441C2AA8A1A64A95B52191A5FDD215",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "A1D7C5E5CA296E4A81C4FDBEA1226EA8",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "30C4AFD7E386CB4891E21FA5164BC165",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorVanityItem, arquivos do jogo) + Francy02/deep-rock-galactic-save-lab game_data.json (vanity armor, classe explicita); GUID identico nas duas bases"
+    },
+    {
+     "nome": "MK4 Armor",
+     "tipo": "armadura (framework)",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "loja do jogo (Accessory Shop), rank 12",
+     "guids": [
+      {
+       "guid": "3BDEA112F8C2204087722AD05CEBB1F3",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "34FC75960F4F7244A0A1C37E54926893",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "C810882939CF7149B86C1505B3B90DD7",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "BE2E6656D5AF554F949816AAF21D4B5B",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorVanityItem, arquivos do jogo) + Francy02/deep-rock-galactic-save-lab game_data.json (vanity armor, classe explicita); GUID identico nas duas bases"
+    },
+    {
+     "nome": "MK5 Armor",
+     "tipo": "armadura (framework)",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "loja do jogo (Accessory Shop), rank 16",
+     "guids": [
+      {
+       "guid": "4A58EC12F780644C89EFAD844FE98E85",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "EEA60DFA8224F740AEF8A80E1F5DD9C4",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "E4DE0716E323FA41A5AFF226D806EDE2",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "B3F0D548AA88C34E9F484FE185075A4C",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorVanityItem, arquivos do jogo) + Francy02/deep-rock-galactic-save-lab game_data.json (vanity armor, classe explicita); GUID identico nas duas bases"
+    },
+    {
+     "nome": "MK6 Armor",
+     "tipo": "armadura (framework)",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "loja do jogo (Accessory Shop), Season 05+",
+     "guids": [
+      {
+       "guid": "B359EBA7C8A9C04CA507E20852B300B3",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "2938EE7F7C827D40B8123D3ED278C2DF",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "EE58927D6BF23745BF183FC0A3F083E2",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "B0807A906F4F8F49A7FA0A00A0FBDC57",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorVanityItem, arquivos do jogo) + Francy02/deep-rock-galactic-save-lab game_data.json (vanity armor, classe explicita); GUID identico nas duas bases"
+    },
+    {
+     "nome": "Scale Brigade",
+     "tipo": "armadura (framework)",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "grátis — prestígio rank 100",
+     "guids": [
+      {
+       "guid": "E2992249A6DEE54C9E24B8F0DD323284",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "2861696F10B99E489999D64B461D198C",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "93312B33E1A90B43A9993F85A3C5184D",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "ACCE3B911AFCB94EB51983B6476D5DD2",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorVanityItem, arquivos do jogo) + Francy02/deep-rock-galactic-save-lab game_data.json (vanity armor, classe explicita); GUID identico nas duas bases"
+    },
+    {
+     "nome": "Dark Future",
+     "tipo": "armadura (framework)",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "DLC paga — pode exigir a DLC na Steam",
+     "guids": [
+      {
+       "guid": "7BD7ABE5AE3A64479F1A5AE798915BA9",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "E8FD1CE75DFFF146AF99B72D6B2BF3CB",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "4C00D7CC64BE1C41B339CA702AC8B07C",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "F4BB02A35E01224ABB873FF552BA98DD",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorVanityItem, arquivos do jogo); classe pela ordem dos blocos por classe no arquivo, ancorada nos MK1-MK6"
+    },
+    {
+     "nome": "Roughneck",
+     "tipo": "armadura (framework)",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "DLC paga — pode exigir a DLC na Steam",
+     "guids": [
+      {
+       "guid": "E21021DC6AA34E43B5387577F03EEBFD",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "FD8245D924F2A74EBFCA348220EC142B",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "2DF72413D86EB74DAAA65B0E4275195E",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "1AFEC4CA1C3362448C10FBF00C7A8636",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorVanityItem, arquivos do jogo); classe pela ordem dos blocos por classe no arquivo, ancorada nos MK1-MK6"
+    },
+    {
+     "nome": "Dawn of the Dread",
+     "tipo": "armadura (framework)",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "DLC paga — pode exigir a DLC na Steam",
+     "guids": [
+      {
+       "guid": "D96CEEBEE078B24C91C26F66205A36EC",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "F1552C512A1DA943AAEF288B51E8F6ED",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "2B81CDB4689C334E933D90778FAD9601",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "641E112A8382DA438E398AA667CD9FD8",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorVanityItem, arquivos do jogo); 4 GUIDs na ordem Driller/Engineer/Gunner/Scout, mesma ordem confirmada em Scale Brigade/Lederhosen nas duas bases"
+    },
+    {
+     "nome": "Robot Rebellion",
+     "tipo": "armadura (framework)",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "DLC paga — pode exigir a DLC na Steam",
+     "guids": [
+      {
+       "guid": "22425FFF4A2BF64098F9571D335A207E",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "BE3947166A9FE9448588DC7BD8005A3A",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "92437D06CBFB984892EF5D34CD96B056",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "64165C19FAC0FA4489ACD7499ACC50EB",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorVanityItem, arquivos do jogo); 4 GUIDs na ordem Driller/Engineer/Gunner/Scout, mesma ordem confirmada em Scale Brigade/Lederhosen nas duas bases"
+    },
+    {
+     "nome": "Biohazard",
+     "tipo": "armadura (framework)",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "DLC paga — pode exigir a DLC na Steam",
+     "guids": [
+      {
+       "guid": "A980551ED0918B4082BBEC6A1134D2A4",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "85D7B3B703F55B43B582A23BD768E209",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "D9775AE117F1554D8BC78DA4CAD54CC8",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "400FAA61EB3DD44386719C30FC52FDD1",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorVanityItem, arquivos do jogo); classe pela ordem dos blocos por classe no arquivo, ancorada nos MK1-MK6"
+    },
+    {
+     "nome": "Order Of The Deep",
+     "tipo": "armadura (framework)",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "DLC paga — pode exigir a DLC na Steam",
+     "guids": [
+      {
+       "guid": "A42EEF0CA212014A92CF08ED3B33FAC3",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "81463A6F71E47645955F91748F34CE2A",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "F94D07F77BC51044AF2BED0D2BF3E544",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "B5EEB273FFE2874FBAD785C6A9C30883",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorVanityItem, arquivos do jogo); 4 GUIDs na ordem Driller/Engineer/Gunner/Scout, mesma ordem confirmada em Scale Brigade/Lederhosen nas duas bases"
+    },
+    {
+     "nome": "Skullcrusher",
+     "tipo": "armadura (framework)",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "DLC paga — pode exigir a DLC na Steam",
+     "guids": [
+      {
+       "guid": "37C09D3AF648774888932135A3FE889C",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "098B765DE5A4FE4AB3C86F4342D6106E",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "FF8ADC319C5141488C8A79F715601EF5",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "F2F9ABE191C1AD4A85FAC0F50AFB1E26",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorVanityItem, arquivos do jogo); 4 GUIDs na ordem Driller/Engineer/Gunner/Scout, mesma ordem confirmada em Scale Brigade/Lederhosen nas duas bases"
+    },
+    {
+     "nome": "Relic Raider",
+     "tipo": "armadura (framework)",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "DLC paga — pode exigir a DLC na Steam",
+     "guids": [
+      {
+       "guid": "D9569BDCE0D67542892374ECB6A8193A",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "8C1DC2C4F8F2D6419FFDEAAA840A6F7F",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "A7009D6B5C648747AA18DD55BFDC97FF",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "36D3834277C90E4EA9D9B10C0C00ED78",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorVanityItem, arquivos do jogo); 4 GUIDs na ordem Driller/Engineer/Gunner/Scout, mesma ordem confirmada em Scale Brigade/Lederhosen nas duas bases"
+    },
+    {
+     "nome": "StreamSuit 5000",
+     "tipo": "armadura (framework)",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "DLC especial — Content Creator Partner",
+     "guids": [
+      {
+       "guid": "C957C87E22B44341A83EB0B9C0B6814E",
+       "anoes": [
+        "Driller"
+       ]
+      },
+      {
+       "guid": "D90EAA57D90B9A4BB5E1A9B9A21F0CE5",
+       "anoes": [
+        "Engineer"
+       ]
+      },
+      {
+       "guid": "8F05E28507058D4F850C962D9CECFF08",
+       "anoes": [
+        "Gunner"
+       ]
+      },
+      {
+       "guid": "02AF9B5E87A7344AB06A7347185162AC",
+       "anoes": [
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorVanityItem, arquivos do jogo); classe pela ordem dos blocos por classe no arquivo, ancorada nos MK1-MK6"
+    },
+    {
+     "nome": "Hospital Gown",
+     "tipo": "armadura (framework)",
+     "ano": "",
+     "destino": "vanity",
+     "origem": "interna — enfermaria (medbay)",
+     "guids": [
+      {
+       "guid": "B938B1A07A8AAD46B78B33E4E0B84CD9",
+       "anoes": [
+        "Driller",
+        "Engineer",
+        "Gunner",
+        "Scout"
+       ]
+      }
+     ],
+     "fonte": "zXIJz999/Deep-Rock-Galactic-Save-Editor items.tsv (ArmorVanityItem, arquivos do jogo); GUID unico, tratado como compartilhado pelas 4 classes"
+    }
+   ]
+  }
+ ],
+ "pendentes_sem_guid_verificado": [
+  {
+   "nome": "Beach Hat / Easter lamb / Lunar Horse",
+   "motivo": "GUID existe na base, mas nenhuma fonte confirma que sejam recompensa de evento; fora da lista por precaucao"
+  },
+  {
+   "nome": "Rocked and Loaded (pintura de armadura da DLC de dez/2026)",
+   "motivo": "DLC lancada com a Season 07; GUID nao consta nas bases consultadas (game_data/items.tsv anteriores), fora da lista ate haver GUID verificado"
+  },
+  {
+   "nome": "Lifejacket (armadura do Space Beach Party 2023)",
+   "motivo": "busca ampla em 2026-12-30 (GitHub, foruns, wiki, dumps): nenhum GUID encontrado em nenhuma fonte publica. So a wiki Fandom cita a armadura, sem preview; o anuncio oficial do Space Beach Party 2023 so cita chapeus e as extracoes do pak (game_data.json/items.tsv) nao tem o item - provavelmente asset nao lancado. Fora da lista ate haver GUID verificado (ver PESQUISA-LIFEJACKET.md)"
+  }
+ ]
+}

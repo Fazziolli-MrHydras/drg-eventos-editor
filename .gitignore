@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Saves e backups (nunca versionar save de ninguém)
+*.sav
+*.backup-*
+
+# PyInstaller / build do EXE
+dist/
+build/
+*.spec
+*.exe
